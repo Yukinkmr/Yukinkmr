@@ -1,16 +1,14 @@
-## Hi there 👋
+## About Me
 
-<!--
-**Yukinkmr/Yukinkmr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Yuki.  
+CS student at the University of Tsukuba, Japan.
 
-Here are some ideas to get you started:
+I'm into computer vision, sports analytics, object tracking, and multimodal LLM agents.  
+I love football and worked as a football analyst at my university.  
+These days, I work out and go running as part of my daily routine.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+You can find me on  
+- [X](https://x.com/yukinkmr_soccer)  
+- [LinkedIn](https://www.linkedin.com/in/yuki-nakamura-4a418b324/)
+
+Website: [https://yukinkmr.github.io/homepage/en/](https://yukinkmr.github.io/homepage/en/)
